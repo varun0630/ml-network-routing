@@ -1,0 +1,31 @@
+{
+  "description": "12-node network with heterogeneous links and multiple routing choices",
+  "nodes": [
+    "S1", "S2", "S3",
+    "R1", "R2", "R3", "R4", "R5", "R6",
+    "D1", "D2", "D3"
+  ],
+  "links": [
+    {"from": "S1", "to": "R1", "latency": 1, "capacity": 10, "loss_prob": 0.0},
+    {"from": "S1", "to": "R2", "latency": 2, "capacity": 8,  "loss_prob": 0.0},
+    {"from": "S2", "to": "R2", "latency": 1, "capacity": 10, "loss_prob": 0.0},
+    {"from": "S2", "to": "R3", "latency": 1, "capacity": 10, "loss_prob": 0.0},
+    {"from": "S3", "to": "R3", "latency": 1, "capacity": 10, "loss_prob": 0.0},
+    {"from": "R1", "to": "R2", "latency": 1, "capacity": 6,  "loss_prob": 0.02},
+    {"from": "R1", "to": "R4", "latency": 1, "capacity": 10, "loss_prob": 0.0},
+    {"from": "R2", "to": "R4", "latency": 2, "capacity": 8,  "loss_prob": 0.0},
+    {"from": "R2", "to": "R5", "latency": 1, "capacity": 10, "loss_prob": 0.0},
+    {"from": "R3", "to": "R5", "latency": 1, "capacity": 10, "loss_prob": 0.0},
+    {"from": "R3", "to": "R6", "latency": 2, "capacity": 6,  "loss_prob": 0.01},
+    {"from": "R4", "to": "R5", "latency": 1, "capacity": 8,  "loss_prob": 0.0},
+    {"from": "R4", "to": "D1", "latency": 1, "capacity": 10, "loss_prob": 0.0},
+    {"from": "R5", "to": "D1", "latency": 2, "capacity": 8,  "loss_prob": 0.0},
+    {"from": "R5", "to": "D2", "latency": 1, "capacity": 10, "loss_prob": 0.0},
+    {"from": "R5", "to": "R6", "latency": 1, "capacity": 10, "loss_prob": 0.0},
+    {"from": "R6", "to": "D2", "latency": 1, "capacity": 8,  "loss_prob": 0.0},
+    {"from": "R6", "to": "D3", "latency": 1, "capacity": 10, "loss_prob": 0.0},
+    {"from": "R4", "to": "D2", "latency": 3, "capacity": 6,  "loss_prob": 0.02}
+  ],
+  "sources": ["S1", "S2", "S3"],
+  "destinations": ["D1", "D2", "D3"]
+}
